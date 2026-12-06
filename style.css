@@ -1,0 +1,184 @@
+/* ===== Página inteira ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 40px 16px;
+  min-height: 100vh;                  /* ocupa a tela toda */
+  background-image: url("fundo.jpg");                /* imagem de fundo */
+  background-size: cover; /*Cobre a tela toda*/
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Poppins', sans-serif;
+  color: #76545D;                        /* cor do texto */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;             /* um item embaixo do outro */
+  align-items: center;                /* centraliza tudo */
+  box-sizing: border-box;
+}
+
+.banner {
+    width: 100%;
+    height: 200px;
+
+    overflow: hidden;
+    border-radius: 18px;
+
+    margin-bottom: 25px;
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    display: block;
+}
+
+.decoration {
+    margin-bottom: 15px;
+}
+
+/* ===== Foto de perfil ===== */
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 25px;
+    text-align: center;
+
+}
+
+.profile img {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+/* CONTAINER PRINCIPAL*/
+
+.container {
+    background-color: #fff9f8;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 40px 30px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(118, 84, 93, 0.08);
+}
+
+/* Perfil */
+.profile {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* ===== Nome e descrição ===== */
+h1 {
+    font-family: 'Playfair Display', serif;     /* fonte do título */
+  margin: 10px;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.subtitle {
+    color: #B98D99;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.description {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.socials {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.socials a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #F8EBEE;
+    color: #76545D;
+
+    text-decoration: none;              /* tira o sublinhado do link */
+    margin-bottom: 12px;                /* espaço entre os botões */
+    padding: 15px 20px;
+    border-radius: 14px;                /* cantos arredondados */
+    font-size: 14px;
+    transition: all 0.3s ease;         /* animação suave */
+
+}
+
+/* Ícones das Redes */
+.socials a i:first-child {
+    font-size: 19px;
+    width: 25px;
+    text-align: center;
+
+}
+
+/*  TEXTO   */
+.socials a span {
+    flex: 1;
+    text-align: left;
+}
+
+/*  SETINHA */
+
+.socials a .arrow {
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+
+/* Efeito ao passar o mouse */
+.socials a:hover {
+  background-color: #E8D2D8;
+  transform: translateY(-3px);
+}
+
+/* Sobre mim */
+.about {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.about p {
+    font-size: 13xp;
+    line-height: 1.9;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    color: #B98D99;
+    font-size: 12px;
+
+    border-top: 1px solid #F0DFE3;
+    padding-top: 20px;
+}
+
+footer p {
+    margin-top: 5px;
+}
